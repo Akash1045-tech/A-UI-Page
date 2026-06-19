@@ -1,0 +1,582 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: 'Cormorant Garamond';
+   
+}
+body{
+    min-height: 100vh ;
+  
+}
+.container{
+  
+    max-width: 1200px ;
+    margin : 1rem auto ;
+    padding : 1rem ;
+  
+
+}
+header{
+    display : flex ;
+    justify-content: space-between;
+    max-width : 1000px ;
+    align-items: center ;
+  
+}
+
+
+.logo{
+    width : 100px ;
+  
+   
+}
+.logo img{ 
+    width : 100% ;
+    height : auto ;
+      border-radius: 5px ;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    gap : 1rem ;
+}
+nav a{
+    
+   
+    text-decoration: none;
+    color : gray ;
+    transition : all 0.1s linear 0s ;
+
+}
+nav a:hover{
+    color : blue ;
+}
+.head_button{
+    background-color: #6366f1 ;
+    height : 30px ;
+
+    padding : 0.4rem ;
+    border-radius: 5px ;
+    transition : all 1s linear 0.1s ;
+}
+.head_button:hover{
+    box-shadow: 1px 1px 4px 2px pink ;
+}
+.head_button a{
+    text-decoration: none;
+    color : white ;
+    
+
+}
+.menu_button{
+    width : 30px ;
+
+}
+.menu_button button {
+    border : none ;
+}
+.menu_button img{
+    width : 100% ;
+    height : auto ;
+
+}
+.content{
+    display : flex ;
+    max-width : 1000px ;
+    gap : 2rem ;
+
+}
+.left{
+
+    display : flex ;
+    flex-direction: column ;
+    justify-content: center;
+    gap : 1rem ;
+    width : 50% ;
+    padding-top : 2rem ;
+    animation: left_right 1s linear 0.1s 1 normal;
+    
+
+}
+@keyframes left_right {
+    0%{
+        opacity : 0 ;
+       transform: translateX(-100%);
+    }
+
+    100%{
+        opacity : 1 ;
+        transform: translateX(0%);
+    }
+    
+}
+.intro p{
+    color : blue ;
+}
+.para p{
+    color : gray ;
+    text-align:  left;
+}
+.left h2{
+    font-size: 3rem ;
+    font-weight:bolder;
+}
+.left_button {
+    display: flex;
+    gap : 1rem ;
+}
+.oneb a{
+    text-decoration: none;
+    color : white ;
+    background-color:#6366f1 ;
+    padding : 0.3rem ;
+    border-radius: 5px ;
+    font-size: 0.8rem ;
+}
+.twob a{
+    text-decoration: none;  
+    color : white ;
+    background-color: black;
+     padding : 0.3rem ;
+    border-radius: 5px ;
+    font-size: 0.8rem ;
+}
+.right{
+    width : 50% ;
+}
+.right img{
+    width : 100% ;
+    height : auto ;
+    border-radius: 10px ;
+}
+.Trusted_company{
+    margin-top: 2rem ;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     animation: left_right 1s linear 0.1s 1 normal;
+
+}
+.Trusted_heading{
+    font-size: 1.5rem;
+
+}
+.Trusted_logos{
+    max-width : 300px ;
+     background-color: lightgray;
+   
+   
+    display : grid ;
+    padding : 1rem ;
+    gap : 1rem ;
+    margin-top : 1rem ;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    border-radius: 5px ;
+}
+.Trusted_logos img{
+  
+    width : 80% ;
+    border-radius: 5px ;
+   
+    height : auto ;
+}
+.container_two{
+    margin : 1rem ;
+    padding : 1rem ;
+    /* max-width : 1000px ; */
+   
+    margin : 0  auto ;
+    background-color: rgba(211, 211, 211, 0.384);
+
+}
+.content_two{
+    max-width: 1000px;
+   margin : 0 auto ;
+   
+}
+.heading_two{
+    text-align: center;
+}
+.para_two{
+    margin : 1rem;
+    text-align: center;
+    text-align: center;
+    color : gray ;
+}
+.card_two{
+    display: grid;
+   
+    grid-template-columns:1fr 1fr;
+row-gap: 1rem ;
+  
+    
+}
+.card{
+    padding : 1rem ;
+    display : flex ;
+    gap : 1rem ;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 10px;
+      color : white ;
+      width : 80% ;
+      margin : 0 auto ;
+      transition: all;
+   
+
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.card_img{
+    width : 50px ;
+}
+.card_img img{
+    width : 100% ;
+    border-radius: 50% ;
+}
+.card_para{
+    font-weight: bolder;
+    font-size: 1.2rem ;
+    text-align: center ;
+}
+.one{
+    background-color: skyblue;
+  
+
+}
+.two{
+    background-color: rgb(219, 127, 127);
+}
+.three{
+    background-color: orange ;
+}
+.four{
+    background-color: hotpink;
+}
+.five{
+    background-color: rgb(129, 212, 129);;
+}
+.six{
+    background-color: rgb(224, 53, 224);
+}
+.container_three{
+    margin : 1rem auto ;
+    max-width : 1200px ;
+    padding : 1rem ;
+
+}
+.three_card{
+    display : grid ;
+    grid-template-columns: 1fr 1fr 1fr ;
+    gap : 1rem ;
+    justify-content: center;
+    margin : 1rem ;
+}
+.other{
+    padding : 1rem ;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap : 0.5rem ;
+    border : 1px solid lightgray ;
+    border-radius: 10px ;
+    transition: all;
+    
+    
+    
+
+}
+.other:hover{
+    transform: scale(1.05);
+   border : 2px solid lightgray ;
+}
+.imagethree{
+    width : 80px ;
+   
+}
+.imagethree img{
+    width : 100% ;
+    height : 100% ;
+     border-radius: 50%;
+    
+}
+.name p{
+    color : blue ;
+    font-size: 1.2rem ;
+    text-align: center;
+}
+.heading_three h2{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 1.4rem ;
+}
+.relation p{
+    text-align: center;
+}
+.brief p{
+    text-align: center;
+}
+.news{
+    display : grid ;
+    grid-template-columns: 1fr 1fr ;
+    margin : 2rem 1rem 1rem 1rem  ;
+
+
+}
+.newsimage{
+    width : 100% ;
+    height : 100% ;
+
+}
+.newsimage img{
+    width : 100% ;
+    height : 100% ;
+}
+.newsinfo{
+    padding : 1rem 1rem 1rem 3rem ;
+    background-color: rgba(211, 211, 211, 0.301);
+    display : flex ;
+    flex-direction: column;
+    justify-content: center;
+    gap : 0.5rem ;
+    
+}
+.news_heading h2{
+    font-size: 1.8rem ;
+    color : blueviolet ;
+    font-weight: bolder;
+}
+.news_sign p{
+    color : gray ;
+    font-size: 0.75rem ;
+
+}
+.form button{
+    background-color: blueviolet;
+    color : white ;
+    padding : 0.4rem ;
+    border-radius: 5px;
+    border : none ;
+    margin-right: 0.5rem ;
+}
+.condition{
+    color : gray ;
+    font-size:0.6rem  ;
+
+}
+.form input{
+    padding : 0.5rem ;
+    border-radius: 5px ;
+    border: none;
+}
+.footer{
+    max-width : 1200px ;
+    margin : 1rem auto ;
+    padding-left: 1rem ;
+   
+
+}
+footer{
+   
+   
+    display : flex ;
+    flex-direction: row;
+     padding : 0  1rem 0 2rem;
+     margin-top : 1rem ;
+
+
+
+}
+.footer_head{
+    width : 40% ;
+    display: flex;
+    flex-direction: column;
+    gap : 1rem 
+
+}
+.foot_image{
+    width : 100px ; 
+}
+.foot_image img{
+    width : 100% ;
+    height : auto ;
+    border-radius: 5px ;
+}
+.foot_para{
+    font-size: 0.9rem ;
+    color : gray ;
+}
+.foot_icon{
+    display : grid ;
+    max-width : 250px ;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    justify-content: center;
+    align-items: center;
+}
+.foot_icon img{
+    width : 70% ;
+    border-radius: 50% ;
+}
+.footer_link{
+    display : grid ;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap : 1rem ;
+      
+      justify-items: center;
+
+}
+.footer_child{
+    display: flex;
+    flex-direction: column;
+    gap : 0.5rem ;
+    padding : 0 1rem 0 1rem  ;
+  
+   
+   
+    
+}
+.footer_child li{
+   list-style: none;
+
+}
+.footer_child{
+    font-size: 0.9rem ;
+}
+.footer_child a{
+    text-decoration: none;
+    color : gray ;
+
+}
+.footer_child a:hover{
+    color : blue ;
+}
+.footer_end{
+    padding : 2rem 1rem 1rem 1rem  ;
+}
+.footer_end p{
+    text-align: center;
+    color: gray;
+
+}
+
+@media (min-width : 800px) {
+    header{
+        margin : 2rem  auto ;
+    
+    }
+    .content {
+        margin : auto ;
+    }
+    .Trusted_company{
+        margin : 2rem auto ;
+    }
+}
+@media (min-width : 600px) {
+    .menu_button{
+        display : none ;
+    }
+    
+    
+}
+@media (max-width : 600px) {
+    nav{
+        display : none ;
+        
+    }
+   
+    .newsinfo{
+        padding : 1rem ;
+       
+    }
+    .news{
+        grid-template-columns: 1fr;
+       
+    }
+
+    .newsimage{
+        display : none ;
+    }
+    .head_button{
+        display: none ;
+    }
+    .Trusted_logos{
+        grid-template-columns: 1fr 1fr;
+        max-width: 200px;
+    }
+    
+}
+@media (max-width : 900px ) {
+    .content{
+        flex-direction: column ;
+       
+    }
+    
+   footer{
+    flex-direction: column;
+   }
+   .footer_head{
+   margin :  0 auto ;
+   align-items: center;
+   }
+  
+   
+    .left{
+        margin : 0 auto ;
+        text-align: center;
+        width : 70% ;
+
+
+    }
+    .left h2{
+        font-size: 2rem ;
+    }
+    .right {
+        margin : 0 auto ;
+        width : 70% ;
+
+
+    }
+    .left_button{
+       justify-content: center;
+    }
+    .three_card{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+    
+
+@media (max-width : 470px ) {
+    .card_two{
+        grid-template-columns: 1fr;
+    }
+    .three_card{
+        grid-template-columns: 1fr;
+    }
+   
+    .footer_link{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width : 350px) {
+    .footer_child{
+        padding : 0;
+    }
+    .footer_child h2{
+        font-size: 0.8rem ;
+       
+    }
+    
+}
